@@ -30,6 +30,16 @@ scoop install asimov-platform/asimov-cli
 See [Scoop's documentation](https://github.com/ScoopInstaller/Scoop/wiki) in
 case of any trouble.
 
+### Not seeing updates?
+
+If Scoop no longer picks up new versions from this bucket, remove the bucket
+and add it again (installed apps are kept):
+
+```pwsh
+scoop bucket rm asimov-platform
+scoop bucket add asimov-platform https://github.com/asimov-platform/scoop-bucket
+```
+
 [ASIMOV Platform]: https://github.com/asimov-platform
 [ASIMOV CLI]: https://github.com/asimov-platform/asimov-cli
 [Scoop]: https://scoop.sh
